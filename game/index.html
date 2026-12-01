@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penjaga Mercusuar — Arcade</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04081a;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 8px;
+  }
+  canvas {
+    width: min(1280px, 96vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #0b1030;
+    border: 2px solid #27406b;
+    border-radius: 6px;
+    cursor: crosshair;
+    image-rendering: auto;
+  }
+  #hint {
+    color: #9fb4c8;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+    text-align: center;
+    user-select: none;
+  }
+  #hint b { color: #ffe9a3; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint"><b>Mouse / ← →</b> arahkan sorot &nbsp;•&nbsp; <b>Spasi / Klik</b> suar &nbsp;•&nbsp; <b>P</b> jeda &nbsp;•&nbsp; <b>R</b> ulang &nbsp;•&nbsp; <b>M</b> bisu</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
